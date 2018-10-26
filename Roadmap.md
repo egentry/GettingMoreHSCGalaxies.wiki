@@ -15,13 +15,15 @@
 
 3. Get information about the missing galaxies
 
-    a. I'll create a simple version of the sky coordinates ("Right Ascension" and "Declination"), the mass and the distance ("redshift") for each galaxy.
+    a. The `galaxy information` directory in the shared google drive contains information about each galaxy. There's one big file `galaxy_information.csv` which includes everything, but is harder to read in. The other files are simpler: `ra` and `dec` are the coordinates (Right Ascension and Declination are particular sky coordinates, and are analogous to longitude and latitude respectively); `log_mass` is mass of the stars in the galaxy where: `log mass = log_10(mass of stars / mass of our sun)`; `redshift.csv` is effectively distance (here's some [background on redshift](https://astronomy.swin.edu.au/cosmos/c/cosmological+redshift), often shortened to "z"). All of these are in the same order as `ids_all.csv`.
+
+    b. Read in the galaxy information. It'll be easier to start by using the individual files and reading it in the same way as you read in the ids.  A more complex approach would be to use the `pandas` package to read in the combined `galaxy_information.csv` table. (We can talk more about that later, but you would use `import pandas as pd; pd.read_csv(galaxy_information.csv)`, and then you get access to a bunch of data manipulation tools outlined [on the pandas webpage](https://pandas.pydata.org/pandas-docs/stable/10min.html))
 
     b. Filter out any galaxy information for galaxies we've already downloaded. 
 
-    c. For the remaining galaxies, create a python `dict` that takes the galaxy id as a key, and contains the coordinates, mass and distance as the values. (So you should be able to access it like `specific_galaxy_information = galaxy_information_dict[2394929129]`). You can choose to hold the information however you like (`list`, `tuple`, `dict`, `namedtuple`, etc)
+    c. If you read in the files individually, now it's time to combine it to keep it a bit cleaner. For the remaining galaxies, create a python `dict` that takes the galaxy id as a key, and contains the coordinates, mass and distance as the values. (So you should be able to access it like `specific_galaxy_information = galaxy_information_dict[2394929129]`). You can choose to hold the information however you like (`list`, `tuple`, `dict`, `namedtuple`, etc). If you read in `galaxy_information.csv`, you can leave it as a `pd.DataFrame`, but drop the unnecessary rows + columns.
 
-    c. Next, we want to prioritize which galaxies to download first. To start, let's get a list (or array, etc) of the galaxy ids, in order of stellar mass (so lowest mass galaxies first). For now it's probably worth just using [`argsort`](https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.argsort.html) from numpy. 
+    c. Next, we want to prioritize which galaxies to download first. To start, let's get a list (or array, etc) of the galaxy ids, in order of stellar mass (so lowest mass galaxies first). For now it's probably worth just using [`argsort`](https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.argsort.html) from numpy. (Or if you're using pandas, just use `sort_values` on your dataframe object.)
 
 4. Create a script to start downloading these galaxies.
 
@@ -29,9 +31,9 @@
 
     b. I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
 
-    c. Don't download all of them yet; we'll worry about that later. Just make sure it's working for a few galaxies.
+    c. Don't download all of them yet; we'll worry about that later. Just download a few to make sure it's working.
 
-5. Create a few sample images. (Combine 3 of the bands into an RGB image)
+5. For a few galaxies, turn the data into viewable images. (Combine 3 of the bands into an RGB `.png` image)
 
     a. We'll talk about how to use DS9 to get a sense of what the images "should" look like. For now, just get DS9 installed ([link](http://ds9.si.edu/site/Home.html)).
 
