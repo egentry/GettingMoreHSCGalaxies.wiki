@@ -3,15 +3,15 @@
 
     a. Download Google's [Drive File Stream](https://support.google.com/drive/answer/7329379). It should have unlimited storage when you sign in with your UCSC account. 
 
-    b. For now, find the shared data [here](https://drive.google.com/drive/folders/1nq_o-KyRZtedfqk7_ee-6tQRPcwKYI99?usp=sharing); in the future I'll make sure it's actually shared to you.
+    b. For now, find the shared data [here](https://drive.google.com/drive/folders/1nq_o-KyRZtedfqk7_ee-6tQRPcwKYI99?usp=sharing); I think I've also shared it with you, so hopefully it can be connected to File Stream ¯\_(ツ)_/¯
 
 2. Figure out which galaxies we already have images of and which galaxies need downloaded images.
 
-    a. Read in the lists of the downloaded galaxy ids and all possible galaxy ids. There's a bunch of ways you can do this. Using commands line `open` and `readline` will give you the greatest understanding for what's going on behind the scenes. Using numpy's `loadtxt` will be simpler but more of a "black box".
+    a. Read in the lists of the downloaded galaxy ids and all possible galaxy ids. There's a bunch of ways you can do this. Using commands line `open` and `readline` will give you the greatest understanding for what's going on behind the scenes ([here's some background](http://www.practicepython.org/exercise/2014/12/06/22-read-from-file.html)). Using numpy's [`loadtxt`](https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.loadtxt.html) will be simpler but more of a "black box".  (To use numpy, you'll need to "import" it, e.g. `import numpy as np; np.loadtxt("my_file.txt")`
 
-    b. Create a list of the ids missing from the galaxy ids.
+    b. Create a list of the ids that are present in "all" ids but missing from the galaxy ids.  Make this into a function that takes 2 lists as inputs and returns a list as an output.
 
-    c. Make sure to create a simple test case of the your function to make sure it's returning the right values.
+    c. Create a few test cases to make sure this function is working properly. E.g. `my_function([0, 1, 2], [0,]) == [1, 2]`
 
 3. Get information about the missing galaxies
 
