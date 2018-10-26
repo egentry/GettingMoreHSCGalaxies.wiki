@@ -7,7 +7,7 @@
 
 2. Figure out which galaxies we already have images of and which galaxies need downloaded images.
 
-    a. Read in the lists of the downloaded galaxy ids and all possible galaxy ids. There's a bunch of ways you can do this. Using commands line `open` and `readline` will give you the greatest understanding for what's going on behind the scenes ([here's some background](http://www.practicepython.org/exercise/2014/12/06/22-read-from-file.html)). Using numpy's [`loadtxt`](https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.loadtxt.html) will be simpler but more of a "black box".  (To use numpy, you'll need to "import" it, e.g. `import numpy as np; np.loadtxt("my_file.txt")`
+    a. Read in the lists of the downloaded galaxy ids and all possible galaxy ids. There's a bunch of ways you can do this. Using functions like `open` and `readline` will give you the greatest understanding for what's going on behind the scenes ([here's some background](http://www.practicepython.org/exercise/2014/12/06/22-read-from-file.html)). Using numpy's [`loadtxt`](https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.loadtxt.html) will be simpler but more of a "black box".  (To use numpy, you'll need to "import" it, e.g. `import numpy as np; np.loadtxt("my_file.txt")`
 
     b. Create a list of the ids that are present in "all" ids but missing from the galaxy ids.  Make this into a function that takes 2 lists as inputs and returns a list as an output.
 
