@@ -25,17 +25,17 @@
 
 4. Create a script to start downloading these galaxies.
 
-    a. Create a free HSC account.
+    a. Create a free HSC account: https://hsc-release.mtk.nao.ac.jp/datasearch/new_user/new
 
-    b. I'll provide a sample script that you can start from.
+    b. I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
 
     c. Don't download all of them yet; we'll worry about that later. Just make sure it's working for a few galaxies.
 
 5. Create a few sample images. (Combine 3 of the bands into an RGB image)
 
-    a. We'll talk about how to use DS9 to get a sense of what the images "should" look like
+    a. We'll talk about how to use DS9 to get a sense of what the images "should" look like. For now, just get DS9 installed ([link](http://ds9.si.edu/site/Home.html)).
 
-    b. We'll talk about how to use astropy to read in `.fits` files.
+    b. We'll talk about how to use astropy to read in `.fits` files. ([link](http://docs.astropy.org/en/stable/io/fits/))
 
     c. We'll talk about some standard image plotting tools (like matplotlib's [`imshow`](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.imshow.html))
 
@@ -43,10 +43,10 @@
 
 6. Get the code running as a big batch on my desktop
 
-    a. Adapt the code so it can be run as a script from the command line
+    a. Adapt the code so it can be run as a script from the command line. (E.g. `python download_images.py file_with_list_of_galaxies_to_download.csv`)
 
-    b. We'll talk about how to "commit", "push" and "pull" the code to github in order to get it on my desktop
+    b. We'll talk about how how to `ssh` into my machine, how to `scp` (copy) things from your machine to mine, and how to use `screen` to start long-running jobs.
 
-    c. We'll talk about how how to `ssh` into my machine, and how to use `screen` to get it started.
+    c. We'll talk about how to "commit", "push" and "pull" the code  in order to get it on my desktop via git/github.
 
     d. Somehow I'll figure out how to link it up to the Google drive folder.
