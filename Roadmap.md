@@ -34,9 +34,13 @@
 
 5. Create a few sample images. (Combine 3 of the bands into an RGB image)
 
-    a. We'll talk about how to use astropy to read in `.fits` files.
+    a. We'll talk about how to use DS9 to get a sense of what the images "should" look like
 
-    b. We'll talk about some standard image plotting tools (like matplotlib's [`imshow`](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.imshow.html))
+    b. We'll talk about how to use astropy to read in `.fits` files.
+
+    c. We'll talk about some standard image plotting tools (like matplotlib's [`imshow`](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.imshow.html))
+
+    d. We'll talk about "stretch" functions used in astronomy to give more useful dynamic ranges to the images.
 
 6. Get the code running as a big batch on my desktop
 
