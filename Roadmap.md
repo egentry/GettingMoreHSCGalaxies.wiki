@@ -1,16 +1,15 @@
 
 1. Get the starting files
 
-    a. Download Google's [Drive File Stream](https://support.google.com/drive/answer/7329379). It should have unlimited storage when you sign in with your UCSC account.  I'll try to create a shared folder for both of us to use.
+    a. Download Google's [Drive File Stream](https://support.google.com/drive/answer/7329379). It should have unlimited storage when you sign in with your UCSC account. 
 
-    b. We'll start off with a simplified version of the data. Later in the process I'll get you up-and-running with some of the more complex data.
-
+    b. For now, find the shared data [here](https://drive.google.com/drive/folders/1nq_o-KyRZtedfqk7_ee-6tQRPcwKYI99?usp=sharing); in the future I'll make sure it's actually shared to you.
 
 2. Figure out which galaxies we already have images of and which galaxies need downloaded images.
 
-    a. Create lists of all galaxy ids and downloaded galaxy ids. For right now only consider something "downloaded" if it has any of the iamge files. (Each image should have 5 "bands": G, R, I, Z, Y. Later we'll care about if we're missing one of the bands, but for now let's just say if it has any bands, then it's "downloaded").
+    a. Read in the lists of the downloaded galaxy ids and all possible galaxy ids. There's a bunch of ways you can do this. Using commands line `open` and `readline` will give you the greatest understanding for what's going on behind the scenes. Using numpy's `loadtxt` will be simpler but more of a "black box".
 
-    b. Create a list of the ids missing from the galaxy ids
+    b. Create a list of the ids missing from the galaxy ids.
 
     c. Make sure to create a simple test case of the your function to make sure it's returning the right values.
 
