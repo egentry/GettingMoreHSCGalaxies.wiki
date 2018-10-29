@@ -19,11 +19,13 @@
 
     b. Read in the galaxy information. It'll be easier to start by using the individual files and reading it in the same way as you read in the ids.  A more complex approach would be to use the `pandas` package to read in the combined `galaxy_information.csv` table. (We can talk more about that later, but you would use `import pandas as pd; pd.read_csv(galaxy_information.csv)`, and then you get access to a bunch of data manipulation tools outlined [on the pandas webpage](https://pandas.pydata.org/pandas-docs/stable/10min.html))
 
-    b. Filter out any galaxy information for galaxies we've already downloaded. 
 
-    c. If you read in the files individually, now it's time to combine it to keep it a bit cleaner. For the remaining galaxies, create a python `dict` that takes the galaxy id as a key, and contains the coordinates, mass and distance as the values. (So you should be able to access it like `specific_galaxy_information = galaxy_information_dict[2394929129]`). You can choose to hold the information however you like (`list`, `tuple`, `dict`, `namedtuple`, etc). If you read in `galaxy_information.csv`, you can leave it as a `pd.DataFrame`, but drop the unnecessary rows + columns.
+    b. If you read in the files individually, now it's time to combine it to keep it a bit cleaner. In particular, it'd be good to make sure we keep the information connected to the right id, even if the order of the ids gets shuffled (which might have happened when creating the list of "undownloaded" ids. So, for the remaining galaxies, create a [python `dict`](https://realpython.com/python-dicts/) that takes the galaxy id as a key, and contains the coordinates, mass and distance as the values. (So you should be able to access it like `specific_galaxy_information = galaxy_information_dict[2394929129]`). You can choose to hold the information however you like (`list`, `tuple`, `dict`, `namedtuple`, etc). If you read in `galaxy_information.csv`, you can leave it as a `pd.DataFrame`, but drop the unnecessary rows + columns.
 
-    c. Next, we want to prioritize which galaxies to download first. To start, let's get a list (or array, etc) of the galaxy ids, in order of stellar mass (so lowest mass galaxies first). For now it's probably worth just using [`argsort`](https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.argsort.html) from numpy. (Or if you're using pandas, just use `sort_values` on your dataframe object.)
+    c. Next, we want to prioritize which galaxies to download first. To start, let's get an list/array/etc of the galaxy ids, in order of stellar mass (so lowest mass galaxies first). For now it's probably worth just using [`argsort`](https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.argsort.html) from numpy. So create a `numpy.array` of galaxy ids and an `numpy.array` of . (Or if you're using pandas, just use `sort_values` on your dataframe object.)
+
+    d. Filter out any galaxy information for galaxies we've already downloaded. 
+
 
 4. Create a script to start downloading these galaxies.
 
