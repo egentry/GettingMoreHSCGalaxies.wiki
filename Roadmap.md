@@ -3,7 +3,7 @@
 
     a. Download Google's [Drive File Stream](https://support.google.com/drive/answer/7329379). It should have unlimited storage when you sign in with your UCSC account. 
 
-    b. For now, find the shared data [here](https://drive.google.com/drive/folders/1nq_o-KyRZtedfqk7_ee-6tQRPcwKYI99?usp=sharing); I think I've also shared it with you, so hopefully it can be connected to File Stream ¯\_(ツ)_/¯
+    b. For now, find the shared data [here](https://drive.google.com/drive/folders/1nq_o-KyRZtedfqk7_ee-6tQRPcwKYI99?usp=sharing); I think I've also shared it with you, so hopefully it can be connected to File Stream ¯\\\_(ツ)\_/¯
 
 2. Figure out which galaxies we already have images of and which galaxies need downloaded images.
 
@@ -31,11 +31,19 @@
 
     a. Create a free HSC account: https://hsc-release.mtk.nao.ac.jp/datasearch/new_user/new
 
-    b. I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
+    b. Get the coordinates of 1 sample galaxy (the RA and the Dec).
 
-    c. Don't download all of them yet; we'll worry about that later. Just download a few to make sure it's working.
+    c. Check that there's a galaxy visible on the [hscMap tool](https://hsc-release.mtk.nao.ac.jp/hscMap/). It'll require that you already have an account. Click "go by coordinate" in the upper left, and enter the coordinates.  You might need to zoom in. If you don't see anything at the center, try another galaxy. You shouldn't have to try more than 1-2 coordinates before you get something. (Note, these will be _small_ galaxies! Don't expect something huge.) Maybe take a screenshot you can refer back to in the future parts. 
 
-5. For a few galaxies, turn the data into viewable images. (Combine 3 of the bands into an RGB `.png` image)
+    d. Download the image manually using [the DAS Quarry](https://hsc-release.mtk.nao.ac.jp/das_quarry/).  Get an image 20 arcseconds wide (see the `Center & size` portion, where sw and sh are the half the width + height, in arcseconds).  Get all broad bands (g, r, i, z, y).
+
+    f. At this point I'll show you how to start exploring astronomy `fits` images using DS9.
+
+    g. [Work in progress!] Now adapt my script (yet to be given to you) to download that same galaxy from the command line. (I know this is redundant, but it's a good way to check that things are working properly). I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
+
+    h. Don't download all of them yet; we'll worry about that later. Just download a few to make sure it's working.
+
+5. For a few galaxies, turn the data into viewable images. (Combine 3 of the bands into an RGB `.png` image). This sort of got folded into point 4f.
 
     a. We'll talk about how to use DS9 to get a sense of what the images "should" look like. For now, just get DS9 installed ([link](http://ds9.si.edu/site/Home.html)).
 
