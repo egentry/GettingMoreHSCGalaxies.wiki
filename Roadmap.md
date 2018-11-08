@@ -39,9 +39,13 @@
 
     f. At this point I'll show you how to start exploring astronomy `fits` images using DS9.
 
-    g. [Work in progress!] Now adapt my script (yet to be given to you) to download that same galaxy from the command line. (I know this is redundant, but it's a good way to check that things are working properly). I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
+    g. Now do the same for the `Upload list` option at the bottom. Do it for the same galaxy as above, for 5 bands 
 
-    h. Don't download all of them yet; we'll worry about that later. Just download a few to make sure it's working.
+    h. [This might be easiest to do in person]. Now do the same from the command line using curl ([info](https://hsc-release.mtk.nao.ac.jp/das_quarry/manual.html#exttools)). I think Windows comes with curl preinstalled these days. In the worst case you could: enable Windows Subsystem for Linux ([instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10)), and then install ubuntu (or another linux distribution) from the windows store.
+
+    i. [Work in progress!] Now adapt my script (yet to be given to you) to download that same galaxy from the command line. (I know this is redundant, but it's a good way to check that things are working properly). I'll provide a sample script that you can start from. But if you get here faster than me, you could take a look at [this notebook](https://github.com/egentry/dwarf_photo-z/blob/master/dwarfz/data/get_training_galaxy_images.ipynb), specifically the bit after "Get the images from the quarry".
+
+    j. Don't download all of them yet; we'll worry about that later. Just download a few to make sure it's working.
 
 5. For a few galaxies, turn the data into viewable images. (Combine 3 of the bands into an RGB `.png` image). This sort of got folded into point 4f.
 
